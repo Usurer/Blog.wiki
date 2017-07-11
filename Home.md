@@ -1,0 +1,2 @@
+I've decided to move from YouTrack Dashboard Wiki notes widget, since it doesn't seem good for anything biggre then a few paragraphs.
+The purpose of this document is to be more like dev diary, not a documentation.
