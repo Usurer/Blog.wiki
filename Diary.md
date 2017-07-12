@@ -1,3 +1,6 @@
+### Jul 12 2017
+I've found (suddenly!) that I have to override Bootstrap stylings for nav links and, obviously, that's just a beginning. I suppose that I should look for a way to get simplified version of Bootstrap theme to prevent this overrides.
+
 ### Jul 11 2017
 I've tired of manually starting Gulp each time I open the project, so I set up VS Task Runner Explorer to start it for me. Since Gulp is installed locally I had to add its path into `Tools -> Options -> Web Package Management -> External Web Tools`. Sadly it didn't work with environment variables like `$(SolutionDir)`, so I had to use the full path. Good thing is - it's not reflected in any git-controlled files.
 
