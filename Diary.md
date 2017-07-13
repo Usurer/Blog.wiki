@@ -6,7 +6,7 @@ While I was adding a Log Off button, I've found that Log Off action requires POS
 - form + `<a>` + script to submit form on click
 Template uses the latter:
 
-```
+```cshtml
     using (Html.BeginForm("LogOff", "Account", FormMethod.Post, new { id = "logoutForm", @class = "navbar-right" }))
     {
     @Html.AntiForgeryToken()
