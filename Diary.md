@@ -26,7 +26,7 @@ Template uses the latter:
     }
 ```
 
-But I didn't like this js in href, and decided to use <button> styled as a link (thanks Bootstrap). After implementing it I found that this Log Off link doesn't really fit into navigation menu - I suppose it should be somehow separated visually.
+But I didn't like this js in href, and decided to use <button> styled as a link (thanks Bootstrap). After implementing it I found that this Log Off link doesn't really fit into navigation menu - I suppose it should be somehow separated visually. [Link to working item](https://ivvlg.myjetbrains.com/youtrack/issue/BLOG-30)
 
 ***
 
