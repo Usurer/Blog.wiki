@@ -1,3 +1,31 @@
+### Jul 13 2017
+I've spent some time to understand the identification code that was provided by MVC template. The whole think is a bit complicated to me - I have to read the code at least - but it works, so it's ok for now.
+While I was adding a Log Off button, I've found that Log Off action requires POST - which is obvious - but that means that I can't simply use `<a href="LogOff">` Alternatives are:
+- ajax
+- form + submit button
+- form + `<a>` + script to submit form on click
+Template uses the latter:
+
+```
+    using (Html.BeginForm("LogOff", "Account", FormMethod.Post, new { id = "logoutForm", @class = "navbar-right" }))
+    {
+    @Html.AntiForgeryToken()
+
+    <ul class="nav navbar-nav navbar-right">
+        <li>
+            @Html.ActionLink("Hello " + User.Identity.GetUserName() + "!",
+              "Index",
+              "Manage",
+              routeValues: null,
+              htmlAttributes: new { title = "Manage" })
+        </li>
+        <li><a href="javascript:document.getElementById('logoutForm').submit()">Log off</a></li>
+    </ul>
+    }
+```
+
+But I didn't like this js in href, and decided to use <button> styled as a link (thanks Bootstrap). After implementing it I found that this Log Off link doesn't really fit into navigation menu - I suppose it should be somehow separated visually.
+
 ### Jul 12 2017
 I've found (suddenly!) that I have to override Bootstrap stylings for nav links and, obviously, that's just a beginning. I suppose that I should look for a way to get simplified version of Bootstrap theme to prevent this overrides.
 
