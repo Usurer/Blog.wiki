@@ -28,6 +28,13 @@ Template uses the latter:
 
 But I didn't like this js in href, and decided to use <button> styled as a link (thanks Bootstrap). After implementing it I found that this Log Off link doesn't really fit into navigation menu - I suppose it should be somehow separated visually.
 
+***
+
+Now I want to enable Login functionality from localhost only. Remote users shouldn't even be able to see the Login button and receive 404 for /Account/Login. How can I do it? 
+1. Move editing functions to a separate application, available only from localhost by setting IIS properly.
+2. Add a special parameter to request via IIS (is it possible?). I should make sure that malefactor won't be able to send this param in request.
+3. Achieve the same as in no.2 but via module or OWIN middleware.
+
 ### Jul 12 2017
 I've found (suddenly!) that I have to override Bootstrap stylings for nav links and, obviously, that's just a beginning. I suppose that I should look for a way to get simplified version of Bootstrap theme to prevent this overrides.
 
