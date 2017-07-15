@@ -2,4 +2,4 @@
 
 [[Memos|Memos]]
 
-[[Sprint planning|Sprint planning]]
+[[Planning|Sprints planning]]
