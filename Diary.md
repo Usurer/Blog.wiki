@@ -1,3 +1,6 @@
+### Jul 15 2017
+Huh. So I've been worrying that I'm moving kinda slow. It seems that my mistake was a lack of a plan - it's not enough to have tickets on kanban board - the whole thing should be planned in sprints with min valuable product target. First thing now is to plan MVP I can do in, say, 1 week. 
+
 ### Jul 13 2017
 I've spent some time to understand the identification code that was provided by MVC template. The whole think is a bit complicated to me - I have to read the code at least - but it works, so it's ok for now.
 While I was adding a Log Off button, I've found that Log Off action requires POST - which is obvious - but that means that I can't simply use `<a href="LogOff">` Alternatives are:
