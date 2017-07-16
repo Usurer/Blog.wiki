@@ -14,3 +14,8 @@ Admin page UI should be as simple as possible - probably just Bootstrap tabs for
 Google / VK / FB authentication.
 Add authorization. Admin settings and Editing should be available only for Admin/Editor roles.
 I want to be able to comment a post (user name, email, comment text, avatar - upload image, or use Gravatar; note - check Hanselman's blog)
+
+## Sprint 5
+I want to be able to edit, delete and restore posts.
+I want to be able to store post drafts.
+I want email notifications about comments.
